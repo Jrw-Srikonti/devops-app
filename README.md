@@ -11,4 +11,4 @@
 
 ## สมาชิกทีม
 
-- Jerawan Srikonti
+- Jerawan Srikonti (หัวหน้าทีม)
