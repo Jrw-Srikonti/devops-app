@@ -1,4 +1,4 @@
-ฃ# devops-app
+# devops-app
 
 แอปตั้งต้นของรายวิชา 10306343 DevOps เป็นเว็บ API ขนาดเล็กที่เขียนด้วย Node.js และ Express
 
@@ -11,7 +11,7 @@
 
 ## สมาชิกทีม
 
+- Jerawan (หัวหน้าทีม)
 - aungkana (ฝ่ายประสานงาน)
 - Gunnn78 (สมาชิกทีม)
 - Chiratchaya314 (ผู้ดูแลเอกสาร)
-- Jerawan Srikonti
