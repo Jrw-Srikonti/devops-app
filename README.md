@@ -14,3 +14,4 @@
 - aungkana (ฝ่ายประสานงาน)
 - Gunnn78 (สมาชิกทีม)
 - Chiratchaya314 (ผู้ดูแลเอกสาร)
+- Jerawan Srikonti
